@@ -5,12 +5,12 @@
                 <!-- Logo -->
                 <div class="flex-shrink-0" style="max-width:150px; max-height:200px">
                     <a   href="/" class="text-white text-2xl font-bold">
-                        <img src="{{ asset('images/image-used/grandezza.jpg') }}" alt="crowned Wild Africa" class="logo-img h-auto pt-4 pr-[4.5rem] lg:pr-[2.5rem]">
+                        <img src="{{ asset('images/image-used/grandezza.jpg') }}" alt="grandezza zanzibar" class="logo-img h-auto w-[4.3rem] lg:w-[5rem] rounded-sm" />
                     </a>
                 </div>
 
                 <!-- Book Now Button and Mobile Menu -->
-                <div class="flex items-center justify-around w-48">
+                <div class="flex items-center justify-end gap-3 w-48">
                     <div class="block">
                         <a  href="{{ route('book-now') }}" class="text-gray-800 px-[10px] lg:px-[20px] py-2 lg:py-[8px] rounded-sm text-sm font-medium bg-white transition-colors text-[9px] lg:text-[12px]" style="font-family: brandon-bold-webfont, sans-serif; letter-spacing: 2.84px !important; text-transform: uppercase !important; font-weight: 700 !important; line-height: 1 !important;">
                             Inquire

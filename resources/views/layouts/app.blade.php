@@ -1,91 +1,93 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="{{ csrf_token() }}">
-
-    <title>{{ config('app.name', 'Crowned wild africa') }}</title>
-    <link rel="icon" type="image/png" href="{{ asset('images/image-used/favicon.ico') }}">
-
-   <!-- Fonts -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Margareth Foundation Tanzania</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link href="{{ asset('css/fonts/used_font/AlternateGotNo1DRegular.woff2') }}" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=The+Girl+Next+Door&display=swap" rel="stylesheet">
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Scripts -->
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
-    @livewireStyles
-    @stack('styles')
-    <style>
-       :root {
-        --background: 0 0% 100%;
-        --foreground: 222.2 84% 4.9%;
-        --card: 0 0% 100%;
-        --card-foreground: 222.2 84% 4.9%;
-        --popover: 0 0% 100%;
-        --popover-foreground: 222.2 84% 4.9%;
-        --primary: 221.2 83.2% 53.3%;
-        --primary-foreground: 210 40% 98%;
-        --secondary: 210 40% 96.1%;
-        --secondary-foreground: 222.2 47.4% 11.2%;
-        --muted: 210 40% 96.1%;
-        --muted-foreground: 215.4 16.3% 46.9%;
-        --accent: 210 40% 96.1%;
-        --accent-foreground: 222.2 47.4% 11.2%;
-        --destructive: 0 84.2% 60.2%;
-        --destructive-foreground: 210 40% 98%;
-        --border: 214.3 31.8% 91.4%;
-        --input: 214.3 31.8% 91.4%;
-        --ring: 221.2 83.2% 53.3%;
-        --radius: 0.5rem;
-    }
-    
-    body {
-        background-color: hsl(var(--background));
-        color: hsl(var(--foreground));
-    }
-    
-    .container {
-        width: 100%;
-        margin-left: auto;
-        margin-right: auto;
-        padding-left: 1rem;
-        padding-right: 1rem;
-    }
-    
-    @media (min-width: 640px) {
-        .container {
-            max-width: 640px;
-            padding-left: 1.5rem;
-            padding-right: 1.5rem;
-        }
-    }
-    
-    @media (min-width: 1024px) {
-        .container {
-            max-width: 1024px;
-        }
-    }
-    
-    @media (min-width: 1280px) {
-        .container {
-            max-width: 1280px;
-        }
-    }
-
-
-@layer components {
-    .container {
-        max-width: 1280px;
-    }
-    }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="font-sans antialiased">
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <!-- Top Row -->
+        <div class="top-header">
+            <div class="container">
+                <div class="top-header-content">
+                    <a href="index.html" class="logo">
+                        <div class="logo">
+                            <img src="images/Maria Margareth.png" alt="Maria Margareth Foundation Tanzania" style="max-height: 60px;">
+                        </div>
+                    </a>
+
+                    <div class="phone-number" id="phone-number">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+255123456789">+255 715 986 016</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- navigation menu and donate -->
+        <nav class="main-navigation">
+            <div class="container">
+                <div class="navbar">
+                    <!-- Logo (visible on mobile) -->
+                    <a href="index.html" class="mobile-logo">
+                        <div class="logo">
+                            <img src="images/Maria Margareth.png" alt="Maria Margareth Foundation Tanzania" style="max-height: 80px;">
+                        </div>
+                    </a>
+                    
+                    <!-- Mobile menu toggle button -->
+                    <div id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    
+                    <!-- Desktop Navigation -->
+                    <div class="desktop-nav">
+                        <ul class="nav-links">
+                            <li><a href="/" class="active">Home</a></li>
+                            <li><a href="{{route('about')}}">About Us</a></li>
+                            <li><a href="{{route('programs')}}">Programs</a></li>
+                            <li><a href="{{route('schools')}}">Our Schools</a></li>
+                            <li><a href="{{route('contact')}}">Contact Us</a></li>
+                            <li><a href="{{route('volunteer')}}">Volunteer</a></li>
+                            <li><a href="{{route('gallery')}}">Gallery</a></li>
+                            <li class="nav-donate"><a href="{{route('donate')}}" class="btn btn-secondary" style="padding: 12px 20px;">Donate Now
+                            </a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Mobile Navigation -->
+                    <div class="mobile-nav" id="mobileNav">
+                        <button class="close-menu" id="closeMenu" aria-label="Close menu">
+                            <i class="fas fa-times"></i>
+                        </button>
+                        <ul class="nav-links" style="
+                        padding-top: 100px;
+                    ">
+                            <li><a href="{{route('home')}}" class="active">Home</a></li>
+                            <li><a href="{{route('about')}}">About Us</a></li>
+                            <li><a href="{{route('programs')}}">Programs</a></li>
+                            <li><a href="{{route('schools')}}">Our Schools</a></li>
+                            <li><a href="{{route('contact')}}">Contact Us</a></li>
+                            <li><a href="{{route('volunteer')}}">Volunteer</a></li>
+                            <li><a href="{{route('gallery')}}">Gallery</a></li>
+                            <li class="nav-donate"><a href="{{route('donate')}}" class="btn btn-secondary" style="padding: 8px 20px;">Donate Now
+                            </a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </header>
     <div class="min-h-screen bg-gray-100">
         <!-- Page Content -->
         <main>
@@ -93,8 +95,64 @@
         </main>
     </div>
 
-    @include('components.footer')
-    @livewireScripts
+<!-- Footer -->
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="logo">
+                        <img src="images/Maria Margareth.png" alt="Maria Margareth Foundation Tanzania" style="max-height: 100px;">
+                    </div>
+                    <p style="padding-top: 20px;">Empowering communities through education, healthcare, and sustainable development initiatives.</p>
+                    <!-- <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div> -->
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="{{route('home')}}">Home</a></li>
+                        <li><a href="{{route('about')}}">About Us</a></li>
+                        <li><a href="{{route('schools')}}">Our Schools</a></li>
+                        <li><a href="{{route('programs')}}">Programs</a></li>
+                        <li><a href="{{route('volunteer')}}">Volunteer</a></li>
+                        <li><a href="{{route('donate')}}">Donate Now</a></li>
+                        <li><a href="{{route('contact')}}">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-address">
+                    <h3>Contact Us</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> P.O. Box 7624, Moshi, Tanzania</p>
+                        <p><i class="fas fa-phone"></i> +255 715 986 016</p>
+                        <p><i class="fas fa-envelope"></i> info@mariamargareth.or.tz</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Maria Margareth Foundation Tanzania. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
 
-</body>
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR-GA-ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'YOUR-GA-ID');
+    </script>
 </html>

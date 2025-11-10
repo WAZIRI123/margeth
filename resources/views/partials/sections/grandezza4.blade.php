@@ -23,7 +23,7 @@
         </h3>
 
         <h5 class="mb-8 max-w-2xl" style="font-family: 'brandon-grotesque', sans-serif; letter-spacing: 1px; font-size: 14px; color: #fffffff9;">
-           Price per person/day
+           Price per day
         </h5>
         
         <!-- Buttons -->
@@ -36,4 +36,5 @@
             </a>
         </div>
     </div>
+    
 </section>

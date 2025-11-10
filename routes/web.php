@@ -47,7 +47,37 @@ Route::get('/destinations/{id}', [DestinationController::class, 'show'])
         return 'Caches cleared!'; // This will be displayed when you visit /clear-cache
     })->name('clear.cache');
     
-       Route::get('/storage-link', function() {
+       // Get Involved Page
+Route::get('/get-involved', function () {
+    return view('get-involved');
+})->name('get-involved');
+
+// Donate Page
+Route::get('/donate', function () {
+    return view('donate');
+})->name('donate');
+
+//schools
+Route::get('/schools', function () {
+    return view('schools');
+})->name('schools');
+
+//volunteer
+Route::get('/volunteer', function () {
+    return view('volunteer');
+})->name('volunteer');
+
+//programs
+Route::get('/programs', function () {
+    return view('programs');
+})->name('programs');
+
+//gallery
+Route::get('/gallery', function () {
+    return view('gallery');
+})->name('gallery');
+
+Route::get('/storage-link', function() {
         $exitCode = Artisan::call('storage:link');
   
         return 'storage link'; // This will be displayed when you visit /clear-cache

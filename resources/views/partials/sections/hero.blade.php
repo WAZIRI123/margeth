@@ -20,7 +20,7 @@
             playsinline
             oncanplay="this.classList.remove('hidden'); document.getElementById('hero-fallback').classList.add('hidden');"
         >
-            <source src="{{ asset('images/image-used/Luxury Thailand Group Trip - Phuket & Phi Phi Islands.mp4') }}" type="video/mp4">
+            <source src="{{ asset('images/image-used/video-hero.mp4') }}" type="video/mp4">
             Your browser does not support the video tag.
         </video>
         <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 97.73%);"></div>
@@ -34,7 +34,7 @@
         <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 " style="font-size: 3.8125rem;
         letter-spacing: 3.5px;font-family: AlternateGotNo1D, sans-serif;line-height: 1.2;
 text-transform: uppercase;">
-            Conquer The <br/>Africa's Summit
+            Smile! <br/>Tourism is happiness
         </h1>
         <div class="flex flex-col sm:flex-row gap-4 py-6">
             <a href="{{ route('book-now') }}" class="inline-block mt-2 bg-transparent hover:bg-[#444] text-white border border-white px-3 py-2 rounded-sm font-medium transition-colors text-sm text-center" style="font-family: brandon-bold-webfont, sans-serif; font-size: 0.8rem !important; letter-spacing: 1.84px !important; text-transform: uppercase !important; font-weight: normal !important;">

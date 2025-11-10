@@ -1,37 +1,93 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="{{ csrf_token() }}">
-
-    <title>{{ config('app.name', 'Crowned Wild Africa') }}</title>
-    <link rel="icon" type="image/png" href="{{ asset('images/image-used/favicon.ico') }}">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.bunny.net">
-    <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
-<link href="{{ asset('css/fonts/used_font/AlternateGotNo1DRegular.woff2') }}" rel="stylesheet">
-    <!-- Scripts -->
-
-      <script>
-    document.addEventListener('livewire:navigated', function() {
-        const thirdPartyScript = document.createElement('script');
-            thirdPartyScript.type = 'text/javascript';
-            thirdPartyScript.setAttribute('data-navigate-track','');
-            thirdPartyScript.setAttribute('defer','');
-            thirdPartyScript.async = true;
-            thirdPartyScript.src = 'https://s3.amazonaws.com/z_192su39m/6bb7049ccrb.js';
-            document.head.appendChild(thirdPartyScript);
-            window.thirdPartyScriptLoaded = true;
-    });
-        
-    </script>
-    
- @vite(['resources/css/app.css', 'resources/js/app.js'])
-@livewireStyles
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Margareth Foundation Tanzania</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
-<body class="font-sans antialiased flex flex-col min-h-screen">
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <!-- Top Row -->
+        <div class="top-header">
+            <div class="container">
+                <div class="top-header-content">
+                    <a href="index.html" class="logo">
+                        <div class="logo">
+                            <img src="{{ asset('images/Maria Margareth.png') }}" alt="Maria Margareth Foundation Tanzania" style="max-height: 60px;">
+                        </div>
+                    </a>
+
+                    <div class="phone-number" id="phone-number">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+255123456789">+255 715 986 016</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- navigation menu and donate -->
+        <nav class="main-navigation">
+            <div class="container">
+                <div class="navbar">
+                    <!-- Logo (visible on mobile) -->
+                    <a href="index.html" class="mobile-logo">
+                        <div class="logo">
+                            <img src="{{ asset('images/Maria Margareth.png') }}" alt="Maria Margareth Foundation Tanzania" style="max-height: 80px;">
+                        </div>
+                    </a>
+                    
+                    <!-- Mobile menu toggle button -->
+                    <div id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    
+                    <!-- Desktop Navigation -->
+                    <div class="desktop-nav">
+                        <ul class="nav-links">
+                            <li><a href="index.html" class="active">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="programs.html">Programs</a></li>
+                            <li><a href="schools.html">Our Schools</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="volunteer.html">Volunteer</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li class="nav-donate"><a href="donate.html" class="btn btn-secondary" style="padding: 12px 20px;">Donate Now
+                            </a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Mobile Navigation -->
+                    <div class="mobile-nav" id="mobileNav">
+                        <button class="close-menu" id="closeMenu" aria-label="Close menu">
+                            <i class="fas fa-times"></i>
+                        </button>
+                        <ul class="nav-links" style="
+                        padding-top: 100px;
+                    ">
+                            <li><a href="index.html" class="active">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="programs.html">Programs</a></li>
+                            <li><a href="schools.html">Our Schools</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="volunteer.html">Volunteer</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li class="nav-donate"><a href="donate.html" class="btn btn-secondary" style="padding: 8px 20px;">Donate Now
+                            </a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </header>
     <div class="flex-1">
         <main>
   
@@ -39,9 +95,62 @@
 
         </main>
     </div>
-    @livewireScripts
-  @include('components.footer')
+<!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="logo">
+                        <img src="images/Maria Margareth.png" alt="Maria Margareth Foundation Tanzania" style="max-height: 100px;">
+                    </div>
+                    <p style="padding-top: 20px;">Empowering communities through education, healthcare, and sustainable development initiatives.</p>
+                    <!-- <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div> -->
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="schools.html">Our Schools</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="donate.html">Donate Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-address">
+                    <h3>Contact Us</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> P.O. Box 7624, Moshi, Tanzania</p>
+                        <p><i class="fas fa-phone"></i> +255 715 986 016</p>
+                        <p><i class="fas fa-envelope"></i> info@mariamargareth.or.tz</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Maria Margareth Foundation Tanzania. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
 
-</body>
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
 
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR-GA-ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'YOUR-GA-ID');
+    </script>
 </html>
