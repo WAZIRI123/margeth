@@ -31,18 +31,35 @@
                         </div>
                     </div>
                 </div>
-                <form class="contact-form scale-in">
+                <form class="contact-form scale-in" action="{{route('contact.submit')}}" method="POST">
+                    @csrf
+                    <!-- display error messages -->
+                    @if ($errors->any())
+                        <div style="color: red;">
+                            <ul>
+                                @foreach ($errors->all() as $error)
+                                    <li>{{ $error }}</li>
+                                @endforeach
+                            </ul>
+                        </div>
+                    @endif
+                    <!-- display success message -->
+                    @if (session('success'))
+                        <div style="color: green;">
+                            {{ session('success') }}
+                        </div>
+                    @endif
                     <div class="form-group">
-                        <input type="text" class="slide-in" placeholder="Your Name" required>
+                        <input type="text" name="name" placeholder="Your Name" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" class="slide-in" placeholder="Your Email" required>
+                        <input type="email" name="email"  placeholder="Your Email" required>
                     </div>
                     <div class="form-group">
-                        <input type="text" placeholder="Subject">
+                        <input type="text" name="subject"  placeholder="Subject">
                     </div>
                     <div class="form-group">
-                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <textarea name="message"  placeholder="Your Message" rows="5" required></textarea>
                     </div>
                     <button type="submit" class="btn btn-primary">Send Message</button>
                 </form>

@@ -90,7 +90,7 @@
     <div class="email-container">
         <!-- Header -->
         <div class="header">
-            <img src="{{ asset('images/image-used/Black-Crowned-logo.png') }}" alt="{{ config('app.name') }}">
+            <img src="{{ asset('images/Maria Margareth.png') }}" alt="{{ config('app.name') }}">
         </div>
         
         <!-- Main Content -->
@@ -117,17 +117,6 @@
                     <div>{{ $contact->created_at->format('F j, Y \a\t g:i a') }}</div>
                 </div>
             </div>
-            
-            <h2>What's Next?</h2>
-            <ul>
-                <li>Our team typically responds within 24-48 hours</li>
-                <li>For urgent inquiries, please call us at +255 780 986 288</li>
-                <li>Learn More About <a href="{{ url('/about') }}">About</a></li>
-            </ul>
-            
-            <p>If you need to add any additional information, please reply to this email.</p>
-            
-            <p>Thank you for choosing {{ config('app.name') }}!</p>
             
             <p>Best regards,<br>
             The {{ config('app.name') }} Team</p>

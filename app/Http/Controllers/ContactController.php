@@ -28,7 +28,6 @@ class ContactController extends Controller
         $validated = $request->validate([
             'name' => 'required|string|max:255',
             'email' => 'required|email|max:255',
-            'phone' => 'nullable|string|max:20',
             'subject' => 'required|string|max:255',
             'message' => 'required|string|max:5000',
         ]);
@@ -41,7 +40,6 @@ class ContactController extends Controller
             $contact = Contact::create([
                 'name' => $validated['name'],
                 'email' => $validated['email'],
-                'phone' => $validated['phone'] ?? null,
                 'subject' => $validated['subject'],
                 'message' => $validated['message'],
                 'ip_address' => $ipAddress,
@@ -50,7 +48,7 @@ class ContactController extends Controller
 
             // Send notification to admin
             try {
-                $adminEmail = config('mail.admin_email', 'info@stansafaris.com');
+                $adminEmail = config('mail.admin_email', 'info@mariamargareth.or.tz');
                 Mail::to($adminEmail)->send(new ContactFormNotification($contact));
             } catch (\Exception $e) {
                 Log::error('Failed to send admin notification email: ' . $e->getMessage());

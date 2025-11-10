@@ -21,11 +21,34 @@
                     </div>
                 </div>
                 
-                <form id="donationForm" class="volunteer-form">
+                <form id="donationForm" class="volunteer-form" action="{{ route('donate.submit') }}" method="POST">
+                    @csrf
+
                     <h3>Make a Donation</h3>
+                    <!-- display errors -->
+                    @if ($errors->any())
+                        <div style="color: red;">
+                            <ul>
+                                @foreach ($errors->all() as $error)
+                                    <li>{{ $error }}</li>
+                                @endforeach
+                            </ul>
+                        </div>
+                    @endif
                     
+                    <!-- display success message -->
+                    @if (session('success'))
+                        <div style="color: green;">
+                            {{ session('success') }}
+                        </div>
+                    @endif
+                    
+                     <div class="form-group">
+                        <label for="donationAmount">Currency Type <span class="required">*</span></label>
+                        <input type="text" id="currency" name="currency" maxlength="3" placeholder="Enter currency" required>
+                    </div>
                     <div class="form-group">
-                        <label for="donationAmount">Donation Amount (TZS) <span class="required">*</span></label>
+                        <label for="donationAmount">Donation Amount <span class="required">*</span></label>
                         <input type="number" id="donationAmount" name="donationAmount" placeholder="Enter custom amount" required>
                     </div>
                     

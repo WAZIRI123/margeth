@@ -6,9 +6,6 @@ use App\Livewire\BookingWizard;
 use App\Models\NewsletterSubscriber;
 use App\Notifications\VerifyNewsletterEmail;
 
-Route::get('/', function () {
-    return view('welcome');
-});
 
 // About Us Page
 Route::get('/about', function () {
@@ -18,6 +15,14 @@ Route::get('/about', function () {
 // Contact Page
 Route::get('/contact', [\App\Http\Controllers\ContactController::class, 'show'])->name('contact');
 Route::post('/contact', [\App\Http\Controllers\ContactController::class, 'submit'])->name('contact.submit');
+
+// Donation Page
+Route::get('/donate', [\App\Http\Controllers\DonationController::class, 'show'])->name('donate');
+Route::post('/donate', [\App\Http\Controllers\DonationController::class, 'submit'])->name('donate.submit');
+
+// Volunteer Page
+Route::get('/volunteer', [\App\Http\Controllers\VolunteerController::class, 'show'])->name('volunteer');
+Route::post('/volunteer', [\App\Http\Controllers\VolunteerController::class, 'submit'])->name('volunteer.submit');
 
 Route::get('/all-packages', [\App\Http\Controllers\PackageController::class, 'index'])->name('all-packages');
 
@@ -103,8 +108,8 @@ Route::get('/special-offers', function () {
     return redirect('/')->with('message', 'Special offers page coming soon!');
 })->name('special-offers');
 
-Route::get('/home', function () {
-    return redirect('/');
+Route::get('/', function () {
+    return view('welcome');
 })->name('home');
 
 //news letter

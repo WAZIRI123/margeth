@@ -13,7 +13,7 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'crowned-wild-africa'),
+    'name' => env('APP_NAME', 'MariaMargarethFoundationTanzania'),
 
     /*
     |--------------------------------------------------------------------------

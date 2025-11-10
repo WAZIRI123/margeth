@@ -142,45 +142,6 @@ window.addEventListener('load', () => {
 // Add scroll event listener for animations
 window.addEventListener('scroll', animateOnScroll);
 
-// Form submission handling
-const contactForm = document.querySelector('.contact-form');
-if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        // Get form data
-        const formData = new FormData(this);
-        const formObject = {};
-        formData.forEach((value, key) => {
-            formObject[key] = value;
-        });
-        
-        // Here you would typically send the form data to a server
-        console.log('Form submitted:', formObject);
-        
-        // Show success message
-        alert('Thank you for your message! We will get back to you soon.');
-        this.reset();
-    });
-}
-
-// Newsletter subscription
-const newsletterForm = document.querySelector('.newsletter-form');
-if (newsletterForm) {
-    newsletterForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        const email = this.querySelector('input[type="email"]').value;
-        
-        // Here you would typically send the email to your server
-        console.log('Newsletter subscription:', email);
-        
-        // Show success message
-        alert('Thank you for subscribing to our newsletter!');
-        this.reset();
-    });
-}
-
 // Back to top button
 const backToTopButton = document.createElement('button');
 backToTopButton.innerHTML = '↑';

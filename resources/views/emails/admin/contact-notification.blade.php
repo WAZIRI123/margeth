@@ -12,17 +12,18 @@
             color: #333333;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
+            background-color: #f5f5f5;
         }
         .email-container {
             max-width: 600px;
             margin: 0 auto;
-            background: #ffffff;
+            background: #0066CC;
         }
         .header {
-            background-color: #1a5276;
-            padding: 20px 0;
+            background-color: #ffffff;
+            padding: 30px 0;
             text-align: center;
+            border-bottom: 1px solid #e0e0e0;
         }
         .header img {
             max-width: 200px;
@@ -30,11 +31,21 @@
         }
         .content {
             padding: 30px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            margin: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
         }
         h1 {
-            color: #1a5276;
+            color: #2c3e50;
             font-size: 24px;
-            margin-top: 0;
+            margin: 0 0 20px 0;
+            font-weight: 600;
+        }
+        p {
+            color: #444444;
+            margin: 0 0 18px 0;
+            line-height: 1.6;
         }
         .alert-badge {
             background: #e74c3c;
@@ -48,21 +59,27 @@
         }
         .message-box {
             background: #f8f9fa;
-            border-left: 4px solid #1a5276;
-            padding: 15px;
-            margin: 20px 0;
-            font-size: 16px;
+            border-left: 4px solid #0066CC;
+            padding: 20px;
+            margin: 25px 0;
+            font-size: 15px;
+            border-radius: 4px;
         }
         .contact-card {
-            background: #f9f9f9;
-            border-radius: 8px;
-            padding: 15px;
-            margin: 10px 0;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 18px;
+            margin: 15px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
         }
         .contact-name {
-            color: #1a5276;
-            font-weight: bold;
-            margin-bottom: 5px;
+            color: #2c3e50;
+            font-weight: 600;
+            font-size: 16px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #eaeaea;
         }
         .action-buttons {
             margin: 25px 0;
@@ -70,29 +87,38 @@
         }
         .action-button {
             display: inline-block;
-            background: #1a5276;
-            color: #ffffff !important;
+            background: #0066CC;
+            color: white !important;
             text-decoration: none;
             padding: 12px 25px;
             border-radius: 4px;
-            margin: 0 10px 10px 0;
-            font-weight: bold;
+            margin: 5px 10px 5px 0;
+            font-weight: 600;
+            transition: background-color 0.2s ease;
+        }
+        .action-button:hover {
+            background: #0052a3;
         }
         .divider {
-            border-top: 1px solid #eeeeee;
-            margin: 25px 0;
+            border-top: 1px solid #eaeaea;
+            margin: 30px 0;
         }
         .footer {
-            background: #1a5276;
-            color: #ffffff;
-            padding: 20px;
+            color: #ecf0f1;
+            padding: 25px 20px;
             text-align: center;
-            font-size: 14px;
+            font-size: 13px;
+            line-height: 1.5;
+            margin-top: 30px;
         }
         .footer a {
-            color: #ffffff;
+            color: #ecf0f1;
             text-decoration: none;
-            margin: 0 10px;
+            margin: 0 8px;
+            font-weight: 500;
+        }
+        .footer a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -100,7 +126,7 @@
     <div class="email-container">
         <!-- Header -->
         <div class="header">
-            <img src="{{ asset('images/star-safaris.png') }}" alt="{{ config('app.name') }}">
+            <img src="{{ asset('images/Maria Margareth.png') }}" alt="{{ config('app.name') }}">
         </div>
         
         <!-- Main Content -->

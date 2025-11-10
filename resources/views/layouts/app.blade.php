@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Maria Margareth Foundation Tanzania</title>
+    <meta description="Maria Margareth Foundation Tanzania is a legally registered nonprofit organization committed to creating sustainable change through education, healthcare, and community development initiatives. Since our establishment, we have been working tirelessly to empower vulnerable communities across Tanzania.">
+    <meta keywords="Maria Margareth Foundation Tanzania">
+    <meta name="author" content="Maria Margareth Foundation Tanzania">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,13 +55,13 @@
                     <!-- Desktop Navigation -->
                     <div class="desktop-nav">
                         <ul class="nav-links">
-                            <li><a href="/" class="active">Home</a></li>
-                            <li><a href="{{route('about')}}">About Us</a></li>
-                            <li><a href="{{route('programs')}}">Programs</a></li>
-                            <li><a href="{{route('schools')}}">Our Schools</a></li>
-                            <li><a href="{{route('contact')}}">Contact Us</a></li>
-                            <li><a href="{{route('volunteer')}}">Volunteer</a></li>
-                            <li><a href="{{route('gallery')}}">Gallery</a></li>
+                            <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home</a></li>
+                            <li><a href="{{ route('about') }}" class="{{ request()->routeIs('about') ? 'active' : '' }}">About Us</a></li>
+                            <li><a href="{{ route('programs') }}" class="{{ request()->routeIs('programs') ? 'active' : '' }}">Programs</a></li>
+                            <li><a href="{{ route('schools') }}" class="{{ request()->routeIs('schools') ? 'active' : '' }}">Our Schools</a></li>
+                            <li><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contact Us</a></li>
+                            <li><a href="{{ route('volunteer') }}" class="{{ request()->routeIs('volunteer') ? 'active' : '' }}">Volunteer</a></li>
+                            <li><a href="{{ route('gallery') }}" class="{{ request()->routeIs('gallery') ? 'active' : '' }}">Gallery</a></li>
                             <li class="nav-donate"><a href="{{route('donate')}}" class="btn btn-secondary" style="padding: 12px 20px;">Donate Now
                             </a></li>
                         </ul>
@@ -69,16 +72,14 @@
                         <button class="close-menu" id="closeMenu" aria-label="Close menu">
                             <i class="fas fa-times"></i>
                         </button>
-                        <ul class="nav-links" style="
-                        padding-top: 100px;
-                    ">
-                            <li><a href="{{route('home')}}" class="active">Home</a></li>
-                            <li><a href="{{route('about')}}">About Us</a></li>
-                            <li><a href="{{route('programs')}}">Programs</a></li>
-                            <li><a href="{{route('schools')}}">Our Schools</a></li>
-                            <li><a href="{{route('contact')}}">Contact Us</a></li>
-                            <li><a href="{{route('volunteer')}}">Volunteer</a></li>
-                            <li><a href="{{route('gallery')}}">Gallery</a></li>
+                        <ul class="nav-links" style="padding-top: 100px;">
+                            <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home</a></li>
+                            <li><a href="{{ route('about') }}" class="{{ request()->routeIs('about') ? 'active' : '' }}">About Us</a></li>
+                            <li><a href="{{ route('programs') }}" class="{{ request()->routeIs('programs') ? 'active' : '' }}">Programs</a></li>
+                            <li><a href="{{ route('schools') }}" class="{{ request()->routeIs('schools') ? 'active' : '' }}">Our Schools</a></li>
+                            <li><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contact Us</a></li>
+                            <li><a href="{{ route('volunteer') }}" class="{{ request()->routeIs('volunteer') ? 'active' : '' }}">Volunteer</a></li>
+                            <li><a href="{{ route('gallery') }}" class="{{ request()->routeIs('gallery') ? 'active' : '' }}">Gallery</a></li>
                             <li class="nav-donate"><a href="{{route('donate')}}" class="btn btn-secondary" style="padding: 8px 20px;">Donate Now
                             </a></li>
                         </ul>

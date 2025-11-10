@@ -22,8 +22,27 @@
                     </div>
                 </div>
                 
-                <form id="volunteerForm" class="volunteer-form">
+                <form id="volunteerForm" class="volunteer-form" action="{{ route('volunteer.submit') }}" method="POST">
+                    @csrf
+
                     <h3>Volunteer Application</h3>
+                    <!-- display errors -->
+                    @if ($errors->any())
+                        <div style="color: red;">
+                            <ul>
+                                @foreach ($errors->all() as $error)
+                                    <li>{{ $error }}</li>
+                                @endforeach
+                            </ul>
+                        </div>
+                    @endif
+
+                    <!-- display success message -->
+                    @if (session('success'))
+                        <div style="color: green;">
+                            {{ session('success') }}
+                        </div>
+                    @endif
                     <div class="form-group">
                         <label for="fullName">Full Name <span class="required">*</span></label>
                         <input type="text" id="fullName" name="fullName" required>

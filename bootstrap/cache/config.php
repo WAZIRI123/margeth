@@ -6,10 +6,10 @@
   14 => 'view',
   'app' => 
   array (
-    'name' => 'KilimanjaroCrestTravel',
+    'name' => 'MariaMargarethFoundationTanzania',
     'env' => 'local',
     'debug' => true,
-    'url' => 'https://KilimanjaroCrestTravel.test',
+    'url' => 'https://mariamargarethfoundation.or.tz/',
     'frontend_url' => 'http://localhost:3000',
     'asset_url' => NULL,
     'timezone' => 'UTC',
@@ -205,7 +205,7 @@
         'driver' => 'octane',
       ),
     ),
-    'prefix' => 'kilimanjarocresttravel_cache_',
+    'prefix' => 'mariamargarethfoundationtanzania_cache_',
   ),
   'contact' => 
   array (
@@ -338,7 +338,7 @@
       'options' => 
       array (
         'cluster' => 'redis',
-        'prefix' => 'kilimanjarocresttravel_database_',
+        'prefix' => 'mariamargarethfoundationtanzania_database_',
         'persistent' => false,
       ),
       'default' => 
@@ -378,7 +378,7 @@
       array (
         'driver' => 'local',
         'root' => 'C:\\laragon\\www\\st-marget-org\\storage\\app/public',
-        'url' => 'https://KilimanjaroCrestTravel.test/storage',
+        'url' => 'https://mariamargarethfoundation.or.tz//storage',
         'visibility' => 'public',
         'throw' => false,
         'report' => false,
@@ -560,7 +560,7 @@
         'username' => 'd5dd48d149845c',
         'password' => '60cd0f822dc924',
         'timeout' => NULL,
-        'local_domain' => 'KilimanjaroCrestTravel.test',
+        'local_domain' => 'mariamargarethfoundation.or.tz',
       ),
       'ses' => 
       array (
@@ -723,7 +723,7 @@
       0 => 2,
       1 => 100,
     ),
-    'cookie' => 'kilimanjarocresttravel_session',
+    'cookie' => 'mariamargarethfoundationtanzania_session',
     'path' => '/',
     'domain' => NULL,
     'secure' => NULL,
